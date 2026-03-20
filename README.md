@@ -72,7 +72,7 @@ jupyter notebook
 Luego abrir el archivo:
 
 ```
-Olarte_Angie_Proyecto_2_pml.ipynb
+prediccion_hipertension_ml.ipynb
 ```
 
 ---
